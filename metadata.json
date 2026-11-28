@@ -1,0 +1,6 @@
+{
+  "name": "Monster Girl Bistro",
+  "description": "Isometric Monster Girl Restaurant Tycoon simulation with dynamic 5x10 to 30x30 grid expansion, 24 monster girl species across 6 origins, and multi-station culinary crafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

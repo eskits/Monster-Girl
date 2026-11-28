@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Monster Girl Bistro</string>
+    <string name="milestone_badge">MILESTONE 1 • ISOMETRIC ENGINE</string>
+    <string name="venue_starter_title">Rundown Starter Diner</string>
+    <string name="btn_reset_camera">Reset View</string>
+    <string name="btn_expand_parcel">Annex +5x5 Parcel</string>
+    <string name="btn_cycle_theme">Cycle Room Theme</string>
+    <string name="btn_toggle_grid">Grid Coords</string>
+    <string name="btn_inspect_species">24-Species Codex</string>
+</resources>

@@ -1,0 +1,158 @@
+{
+  "setId": "retro-counter",
+  "unitKind": "base-counter",
+  "footprint": "1x1",
+  "footprintW": 1,
+  "footprintD": 1,
+  "cabinetStyle": "retro-diner-laminate",
+  "cabinetColorOverride": null,
+  "countertopSurface": "retro-formica",
+  "frontLayout": "flat-panel",
+  "hardwareStyle": "none",
+  "hostSurfaceY": 0.88,
+  "mountY": null,
+  "isStatic": true,
+  "tileSize": 256,
+  "directionMode": "4-way",
+  "directions": [
+    "SW",
+    "NW",
+    "NE",
+    "SE"
+  ],
+  "autoTileSwapEnabled": true,
+  "pieces": [
+    {
+      "id": "retro-counter_straight_bs-on",
+      "folder": "straight_bs-on",
+      "footprint": "1x1",
+      "tileRole": "straight",
+      "hasBacksplash": true,
+      "placementMode": "floor",
+      "hostSurfaceY": 0.88,
+      "mountY": null,
+      "directions": [
+        "SW",
+        "NW",
+        "NE",
+        "SE"
+      ],
+      "files": {
+        "SW": "straight_bs-on/retro-counter-straight-bs-on_Static_SW.png",
+        "NW": "straight_bs-on/retro-counter-straight-bs-on_Static_NW.png",
+        "NE": "straight_bs-on/retro-counter-straight-bs-on_Static_NE.png",
+        "SE": "straight_bs-on/retro-counter-straight-bs-on_Static_SE.png"
+      }
+    },
+    {
+      "id": "retro-counter_inner-corner_bs-on",
+      "folder": "inner-corner_bs-on",
+      "footprint": "1x1",
+      "tileRole": "inner-corner",
+      "hasBacksplash": true,
+      "placementMode": "floor",
+      "hostSurfaceY": 0.88,
+      "mountY": null,
+      "directions": [
+        "SW",
+        "NW",
+        "NE",
+        "SE"
+      ],
+      "files": {
+        "SW": "inner-corner_bs-on/retro-counter-inner-corner-bs-on_Static_SW.png",
+        "NW": "inner-corner_bs-on/retro-counter-inner-corner-bs-on_Static_NW.png",
+        "NE": "inner-corner_bs-on/retro-counter-inner-corner-bs-on_Static_NE.png",
+        "SE": "inner-corner_bs-on/retro-counter-inner-corner-bs-on_Static_SE.png"
+      }
+    },
+    {
+      "id": "retro-counter_outer-corner_bs-on",
+      "folder": "outer-corner_bs-on",
+      "footprint": "1x1",
+      "tileRole": "outer-corner",
+      "hasBacksplash": true,
+      "placementMode": "floor",
+      "hostSurfaceY": 0.88,
+      "mountY": null,
+      "directions": [
+        "SW",
+        "NW",
+        "NE",
+        "SE"
+      ],
+      "files": {
+        "SW": "outer-corner_bs-on/retro-counter-outer-corner-bs-on_Static_SW.png",
+        "NW": "outer-corner_bs-on/retro-counter-outer-corner-bs-on_Static_NW.png",
+        "NE": "outer-corner_bs-on/retro-counter-outer-corner-bs-on_Static_NE.png",
+        "SE": "outer-corner_bs-on/retro-counter-outer-corner-bs-on_Static_SE.png"
+      }
+    },
+    {
+      "id": "retro-counter_straight_bs-off",
+      "folder": "straight_bs-off",
+      "footprint": "1x1",
+      "tileRole": "straight",
+      "hasBacksplash": false,
+      "placementMode": "floor",
+      "hostSurfaceY": 0.88,
+      "mountY": null,
+      "directions": [
+        "SW",
+        "NW",
+        "NE",
+        "SE"
+      ],
+      "files": {
+        "SW": "straight_bs-off/retro-counter-straight-bs-off_Static_SW.png",
+        "NW": "straight_bs-off/retro-counter-straight-bs-off_Static_NW.png",
+        "NE": "straight_bs-off/retro-counter-straight-bs-off_Static_NE.png",
+        "SE": "straight_bs-off/retro-counter-straight-bs-off_Static_SE.png"
+      }
+    },
+    {
+      "id": "retro-counter_inner-corner_bs-off",
+      "folder": "inner-corner_bs-off",
+      "footprint": "1x1",
+      "tileRole": "inner-corner",
+      "hasBacksplash": false,
+      "placementMode": "floor",
+      "hostSurfaceY": 0.88,
+      "mountY": null,
+      "directions": [
+        "SW",
+        "NW",
+        "NE",
+        "SE"
+      ],
+      "files": {
+        "SW": "inner-corner_bs-off/retro-counter-inner-corner-bs-off_Static_SW.png",
+        "NW": "inner-corner_bs-off/retro-counter-inner-corner-bs-off_Static_NW.png",
+        "NE": "inner-corner_bs-off/retro-counter-inner-corner-bs-off_Static_NE.png",
+        "SE": "inner-corner_bs-off/retro-counter-inner-corner-bs-off_Static_SE.png"
+      }
+    },
+    {
+      "id": "retro-counter_outer-corner_bs-off",
+      "folder": "outer-corner_bs-off",
+      "footprint": "1x1",
+      "tileRole": "outer-corner",
+      "hasBacksplash": false,
+      "placementMode": "floor",
+      "hostSurfaceY": 0.88,
+      "mountY": null,
+      "directions": [
+        "SW",
+        "NW",
+        "NE",
+        "SE"
+      ],
+      "files": {
+        "SW": "outer-corner_bs-off/retro-counter-outer-corner-bs-off_Static_SW.png",
+        "NW": "outer-corner_bs-off/retro-counter-outer-corner-bs-off_Static_NW.png",
+        "NE": "outer-corner_bs-off/retro-counter-outer-corner-bs-off_Static_NE.png",
+        "SE": "outer-corner_bs-off/retro-counter-outer-corner-bs-off_Static_SE.png"
+      }
+    }
+  ]
+}
